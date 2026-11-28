@@ -1,0 +1,10 @@
+node_modules/
+.next/
+dist/
+blockchain/cache/
+blockchain/artifacts/
+gateway/.chart_venv/
+.DS_Store
+*.log
+.env
+.env.local
